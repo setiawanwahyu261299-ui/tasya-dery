@@ -2,7 +2,7 @@
 // APPS SCRIPT URL — Ganti dengan URL deployment lo
 // ============================================================
 const APPS_SCRIPT_URL =
-  "https://script.google.com/macros/s/AKfycbxOa1TJv4F8wffUGVFTHWQN8dM7upLwewLbbZCHgwWBkSATS3l5lv2WkNshTmvSH9wx7g/exec";
+  "https://script.google.com/macros/s/AKfycbyeU9goxuCdUWB387pksAtvY2woaR-6vyFv7m2Bf6NtsRc72fRt4pzljhSiZp8mlrA1/exec";
 
 /* =============================
    ANGKA JALAN — dipakai bareng buat angka tanggal Event & total

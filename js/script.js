@@ -504,7 +504,7 @@ document.addEventListener("DOMContentLoaded", function () {
   /* =============================
      COUNTDOWN TIMER
   ============================= */
-  const weddingDate = new Date("2026-12-05T08:00:00+07:00");
+  const weddingDate = new Date("2026-12-13T08:00:00+07:00");
 
   function updateCountdown() {
     const diff = weddingDate - new Date();
@@ -1666,11 +1666,11 @@ if (addToCalendarBtn) {
   addToCalendarBtn.addEventListener("click", () => {
     const title = encodeURIComponent("The Wedding of Tasya & Dery");
     const details = encodeURIComponent(
-      "Tanpa mengurangi rasa hormat, kami mengundang Anda untuk hadir di perayaan pernikahan Tasya & Dery.\n\n- Akad Nikah: 08.00 WIB\n- Resepsi: 13.00 - 18.00",
+      "Tanpa mengurangi rasa hormat, kami mengundang Anda untuk hadir di perayaan ngunduh mantu Tasya & Dery.\n\n- Ngunduh Mantu: 11.00 - Selesai",
     );
     const location = encodeURIComponent("Mempawah Convention Center (MCC)");
-    // 5 Desember 2026 jam 01:00 WIB - Selesai (07:00 - 18:00 UTC)
-    const dates = "20261205T010000Z/20261205T070000Z";
+    // 13 Desember 2026 jam 01:00 WIB - Selesai (07:00 - 18:00 UTC)
+    const dates = "20261213T110000Z/20261213T070000Z";
 
     const gcalUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=${dates}&details=${details}&location=${location}`;
 

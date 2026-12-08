@@ -1629,7 +1629,7 @@ function initMusicPlayer() {
     fadeInterval = setInterval(() => {
       steps++;
       if (music.volume < 0.65) {
-        music.volume = Math.min(music.volume + 0.05, 0.7);
+        music.volume = Math.min(music.volume + 0.01, 0.7);
       }
       if (music.volume >= 0.65 || steps >= 14) {
         clearInterval(fadeInterval);
